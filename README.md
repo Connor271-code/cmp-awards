@@ -9,4 +9,4 @@
 - **Telegram Mini App:** [t.me/cmp_awards_2026_bot/Connor](https://t.me)
 - **Telegram Channel:** [t.me/cmp056](https://t.me)
 - **Discord Channel:** [discord.gg/d5BxbDufHX](https://discord.gg)
-- **Website:** [https://vercel.app](https://year-wrapped-sigma.vercel.app/)
+- **Website:** [C.M.P award](https://year-wrapped-sigma.vercel.app/)
